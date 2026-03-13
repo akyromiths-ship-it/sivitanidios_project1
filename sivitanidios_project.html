@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Σιβιτανίδειος - School Project</title>
+<style>
+body{margin:0;font-family:Segoe UI,Arial;background:#0b1020;color:white}
+nav{background:#11182e;padding:15px;display:flex;justify-content:center;gap:30px;position:sticky;top:0}
+nav a{color:white;text-decoration:none;font-weight:bold}
+nav a:hover{color:#38bdf8}
+.hero{height:60vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:linear-gradient(120deg,#1e3a8a,#0f172a)}
+.hero h1{font-size:48px;margin-bottom:10px}
+.section{padding:60px 20px;max-width:1100px;margin:auto}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.card{background:#131a33;padding:25px;border-radius:12px;transition:0.3s}.card:hover{transform:translateY(-8px);background:#1c2445}
+.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:15px;margin-top:20px}
+.timeline div{background:#131a33;padding:15px;border-radius:10px;text-align:center}
+button{background:#2563eb;border:none;padding:12px 20px;border-radius:8px;color:white;cursor:pointer;margin:5px}button:hover{background:#1d4ed8}
+.quiz{text-align:center}.score{font-size:22px;margin-top:10px}
+footer{text-align:center;padding:25px;background:#11182e;margin-top:40px}
+</style>
+</head>
+<body>
+
+<nav>
+<a href="#home">Αρχική</a>
+<a href="#history">Ιστορία</a>
+<a href="#studies">Τομείς</a>
+<a href="#map">Τοποθεσία</a>
+<a href="#quiz">Quiz</a>
+</nav>
+
+<div class="hero" id="home">
+<h1>Σιβιτανίδειος Σχολή</h1>
+<p>School Project Website</p>
+</div>
+
+<div class="section" id="history">
+<h2>Η Ιστορία</h2>
+<p>
+Η Σιβιτανίδειος Σχολή είναι ένα από τα σημαντικότερα τεχνικά εκπαιδευτικά ιδρύματα στην Ελλάδα.
+Ιδρύθηκε χάρη στη δωρεά του ευεργέτη Βασίλειου Σιβιτανίδη και σκοπός της ήταν να προσφέρει
+τεχνική εκπαίδευση και επαγγελματικές δεξιότητες στους μαθητές.
+</p>
+<div class="timeline">
+<div><b>1927</b><br>Ίδρυση της σχολής</div>
+<div><b>1950</b><br>Ανάπτυξη εργαστηρίων</div>
+<div><b>1980</b><br>Νέοι τεχνολογικοί τομείς</div>
+<div><b>2000+</b><br>Ψηφιακή εκπαίδευση</div>
+</div>
+</div>
+
+<div class="section" id="studies">
+<h2>Τομείς Σπουδών</h2>
+<div class="cards">
+<div class="card">
+<h3>💻 Πληροφορική</h3>
+<p>Προγραμματισμός, δίκτυα και ανάπτυξη εφαρμογών.</p>
+</div>
+<div class="card">
+<h3>⚡ Ηλεκτρονικά</h3>
+<p>Ηλεκτρονικά κυκλώματα και τεχνικά συστήματα.</p>
+</div>
+<div class="card">
+<h3>🔧 Μηχανολογία</h3>
+<p>Μηχανές, κατασκευές και εργαστηριακή εμπειρία.</p>
+</div>
+<div class="card">
+<h3>🔌 Ηλεκτρολογία</h3>
+<p>Ηλεκτρικές εγκαταστάσεις και ενέργεια.</p>
+</div>
+<div class="card">
+<h3>🎨 Γραφικές Τέχνες</h3>
+<p>Σχεδιασμός, εκτύπωση και ψηφιακά γραφικά.</p>
+</div>
+<div class="card">
+<h3>🤖 Αυτοματισμοί</h3>
+<p>Βιομηχανικοί αυτοματισμοί και σύγχρονα συστήματα.</p>
+</div>
+<div class="card">
+<h3>📊 Διοίκηση & Οικονομία</h3>
+<p>Οργάνωση επιχειρήσεων και οικονομικά.</p>
+</div>
+</div>
+</div>
+
+<div class="section" id="map">
+<h2>Τοποθεσία Σχολής</h2>
+<p>Η Σιβιτανίδειος Σχολή βρίσκεται στην Καλλιθέα, Αθήνα.</p>
+<div style="margin-top:20px;border-radius:12px;overflow:hidden">
+<iframe width="100%" height="400" style="border:0" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Sivitanidios%20School%20Athens&output=embed"></iframe>
+</div>
+</div>
+
+<div class="section quiz" id="quiz">
+<h2>Quiz</h2>
+<p id="question">Ποιος ήταν ο ευεργέτης της Σιβιτανιδείου;</p>
+<button onclick="answer(true)">Βασίλειος Σιβιτανίδης</button>
+<button onclick="answer(false)">Πλάτωνας</button>
+<button onclick="answer(false)">Αριστοτέλης</button>
+<p id="result"></p>
+<div class="score">Score: <span id="score">0</span></div>
+</div>
+
+<footer>
+School Project Website - Σιβιτανίδειος
+</footer>
+
+<script>
+let score=0;
+function answer(correct){
+if(correct){score++;document.getElementById("result").innerText="Σωστό! 🎉"}else{
+document.getElementById("result").innerText="Λάθος!"}
+document.getElementById("score").innerText=score;
+}
+</script>
+
+</body>
+</html>
